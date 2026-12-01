@@ -2,7 +2,7 @@
     "name": "Snappthis",
     "short_name": "Snappthis",
     "lang": "nl",
-    "start_url": "/login",
+    "start_url": "/",
     "id": "Snappthhis",
     "display": "standalone",
     "theme_color": "#172f3b",

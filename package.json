@@ -29,10 +29,10 @@
   },
   "homepage": "https://github.com/fdnd-task/pleasurable-ui#readme",
   "dependencies": {
-    "cookie-parser": "^1.4.7",
     "express": "^5.0.1",
     "liquidjs": "^10.21.0",
-    "multer": "^2.1.1"
+    "multer": "^2.1.1",
+    "serverless-http": "^4.0.0"
   },
   "devDependencies": {
     "browser-sync": "^3.0.4",

@@ -1,10 +1,9 @@
-const cacheVersion = "snappthis-v1";
+const cacheVersion = "snappthis-v2";
 
 const AssetsToCache = [
     //statische bestanden
     "/styles.css",
     "/script.js",
-    "/login.js",
     "/manifest.json",
     "/assets/logo.png",
     "/assets/snappthis-logo.svg",
@@ -12,7 +11,6 @@ const AssetsToCache = [
     "/fonts/Bariol_Regular.otf",
     //routes
     "/",
-    "/login",
     "/groups",
     "/snapps",
     "/offline",
